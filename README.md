@@ -94,6 +94,7 @@ https://fastly.jsdelivr.net/gh/zueston/tvbox-api-backup@33b227e/output/android5/
 
 
 
+
 ## 订阅地址（jsDelivr CDN 优先，`@agg-latest` 必带）
 
 点播·干净版（无验证门；普通广告源在此档，盒子 AI 规则可自动去广告）
@@ -129,11 +130,11 @@ https://fastly.jsdelivr.net/gh/zueston/tvbox-api-backup@33b227e/output/android5/
 
 直播源
 ```
-可直连(71条)      https://gh-proxy.com/https://raw.githubusercontent.com/zueston/tvbox-api-backup/main/output/live_direct.txt
+可直连(70条)      https://gh-proxy.com/https://raw.githubusercontent.com/zueston/tvbox-api-backup/main/output/live_direct.txt
 ```
 要验证
 ```
-需广告/验证(13条)   https://gh-proxy.com/https://raw.githubusercontent.com/zueston/tvbox-api-backup/main/output/live_ad.txt
+需广告/验证(15条)   https://gh-proxy.com/https://raw.githubusercontent.com/zueston/tvbox-api-backup/main/output/live_ad.txt
 ```
 
 | 用途 | 安卓5+ | 安卓4 |
@@ -159,9 +160,9 @@ https://fastly.jsdelivr.net/gh/zueston/tvbox-api-backup@33b227e/output/android5/
 
 说明：jsDelivr（fastly/gcore/testingcf）对滚动 tag `@agg-latest` 的边缘缓存不可靠——某节点可能长时间不刷新而返回旧配置（表现为「配置获取失败/乱码/验证门」），且 jsDelivr **不支持 .jar**。所以本仓库主推 gh-proxy 直链，raw 原址始终是最新的；jsDelivr 只作加载快的备选。若要用 jsDelivr，请用 **commit 定点**（如 `@05fdd0e`）而非 `@agg-latest`，commit 缓存不可变、推送即新鲜。
 
-## 直播源地址（完整 84 条，独立直播订阅）
+## 直播源地址（完整 85 条，独立直播订阅）
 
-**不分安卓4 / 安卓5+**：以下均为 m3u/txt 的 HTTP 订阅地址，走普通网络请求，旧内核同样可拉。填 IPTV 播放器、TVBox/影视仓的直播地址，或 `single.json` 的 `lives` 都从这里取。其中 13 条需过广告/验证（见下表与 `output/live_ad.txt`），其余 71 条可直连（`output/live_direct.txt`）。
+**不分安卓4 / 安卓5+**：以下均为 m3u/txt 的 HTTP 订阅地址，走普通网络请求，旧内核同样可拉。填 IPTV 播放器、TVBox/影视仓的直播地址，或 `single.json` 的 `lives` 都从这里取。其中 15 条需过广告/验证（见下表与 `output/live_ad.txt`），其余 70 条可直连（`output/live_direct.txt`）。
 
 ```
 APTV          https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u
@@ -203,7 +204,7 @@ yuan          http://wangziduoqing.com/yuan/zb.txt
 咪咕TV直播        https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA
 地方台直播         https://sd.shandong.bbroot.com/xk/zb.txt
 夜空            https://pan.szfx.top/down.php/4f5dad27633e1293d7ef2317ee9c801e.txt
-夜空1           https://pan.29o.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt
+夜空1           https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt
 央视频           https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt
 尘墨            https://52xiaobai.cn/ceshi/zb.php
 应该能看          https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt
@@ -220,7 +221,8 @@ yuan          http://wangziduoqing.com/yuan/zb.txt
 游魂            https://www.iyouhun.com/tv/zb
 电视直播          http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
 移动            https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/ext/移动
-线路            http://www.52top.com.cn:678/downloads/migu.txt
+线路1           http://www.52top.com.cn:678/downloads/migu.txt
+线路3           http://iptv.ruyitv.cc/m3u/tv.txt
 经典电视剧         https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt
 综合直播          https://ds65.tv1288.xyz
 综合直播1线        http://193.123.86.190:14888/TV/iptv.php
@@ -256,7 +258,7 @@ yuan          http://wangziduoqing.com/yuan/zb.txt
 
 下列直播线路直接打开是**广告中间页、授权注册公告、网盘/图床落地页或已失效**，需在浏览器/微信里过一道验证才能拿到真实源；其余线路可直接当订阅用。
 
-以下 13 条**不能直接当订阅地址填**（或浏览器打开需先过中间页），其余 71 条可直连。
+以下 15 条**不能直接当订阅地址填**（或浏览器打开需先过中间页），其余 70 条可直连。
 
 | 名称 | 类型 | 判定 | 完整地址 |
 |---|---|---|---|
@@ -266,9 +268,11 @@ yuan          http://wangziduoqing.com/yuan/zb.txt
 | 尘墨 | HTML | 网页/验证页（授权/注册公告/JS跳转/倒计时） | `https://52xiaobai.cn/ceshi/zb.php` |
 | 划了 | FAIL | 拉取失败 | `https://pan.szfx.top/down.php/dcb0cc6a6935b5e62b2659eba6718471.txt` |
 | 夜空 | FAIL | 拉取失败 | `https://pan.szfx.top/down.php/4f5dad27633e1293d7ef2317ee9c801e.txt` |
+| 线路1 | FAIL | 拉取失败 | `http://www.52top.com.cn:678/downloads/migu.txt` |
 | 裤佬YY直播 | FAIL | 拉取失败 | `https://yy.445569.xyz/live.m3u` |
 | 裤佬虎牙直播 | FAIL | 拉取失败 | `https://huya.445569.xyz/live.m3u` |
-| 夜空1 | TXT | 源可直连，网页打开是网盘下载页/网盘域 | `https://pan.29o.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt` |
+| 韩国Panda直播 | FAIL | 拉取失败 | `https://jsnzkpg4.pages.dev/https://xiongmao.caonizuzong.indevs.in/all.m3u` |
+| 夜空1 | TXT | 源可直连，网页打开是网盘下载页/网盘域 | `https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt` |
 | 央视频 | M3U | 源可直连，网页打开是网盘下载页 | `https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt` |
 | 很少 | TXT | 源可直连，网页打开是网盘下载页 | `https://mpimg.cn/down.php/fa04b02ffac54ac877f5250d3d70e494.txt` |
 | 有效期27年7月 | M3U | 源可直连，网页打开是带token参数 | `http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512` |

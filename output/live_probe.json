@@ -26,7 +26,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 177124,
+  "bytes": 89695,
   "origin": "lubin776"
  },
  {
@@ -56,7 +56,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 67664,
+  "bytes": 67979,
   "origin": "lubin776"
  },
  {
@@ -96,7 +96,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/octet-stream",
-  "bytes": 21946,
+  "bytes": 21971,
   "origin": "lubin776"
  },
  {
@@ -116,7 +116,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 20681,
+  "bytes": 19061,
   "origin": "lubin776"
  },
  {
@@ -136,7 +136,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 112417,
+  "bytes": 112775,
   "origin": "lubin776"
  },
  {
@@ -156,7 +156,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/octet-stream",
-  "bytes": 125541,
+  "bytes": 112755,
   "origin": "lubin776"
  },
  {
@@ -216,7 +216,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 71826,
+  "bytes": 79406,
   "origin": "lubin776"
  },
  {
@@ -256,7 +256,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain",
-  "bytes": 137041,
+  "bytes": 200000,
   "origin": "lubin776"
  },
  {
@@ -286,7 +286,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 22480,
+  "bytes": 23321,
   "origin": "lubin776"
  },
  {
@@ -368,7 +368,7 @@
   "reason": "返回网页而非源数据",
   "marks": [],
   "ctype": "text/html; charset=utf-8",
-  "bytes": 189411,
+  "bytes": 20133,
   "origin": "lubin776"
  },
  {
@@ -393,7 +393,7 @@
  },
  {
   "name": "夜空1",
-  "url": "https://pan.29o.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt",
+  "url": "https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt",
   "kind": "TXT",
   "reason": "",
   "marks": [
@@ -436,7 +436,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 176070,
+  "bytes": 165912,
   "origin": "lubin776"
  },
  {
@@ -468,7 +468,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain",
-  "bytes": 4711,
+  "bytes": 6379,
   "origin": "lubin776"
  },
  {
@@ -478,7 +478,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 176252,
+  "bytes": 172423,
   "origin": "lubin776"
  },
  {
@@ -498,7 +498,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/octet-stream",
-  "bytes": 178443,
+  "bytes": 171034,
   "origin": "lubin776"
  },
  {
@@ -520,7 +520,7 @@
    "带token参数"
   ],
   "ctype": "application/vnd.apple.mpegurl; charset=utf-8",
-  "bytes": 6947,
+  "bytes": 2851,
   "origin": "lubin776"
  },
  {
@@ -562,7 +562,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 112764,
+  "bytes": 136872,
   "origin": "lubin776"
  },
  {
@@ -576,13 +576,23 @@
   "origin": "lubin776"
  },
  {
-  "name": "线路",
+  "name": "线路1",
   "url": "http://www.52top.com.cn:678/downloads/migu.txt",
-  "kind": "M3U",
+  "kind": "FAIL",
+  "reason": "<urlopen error [Errno 101] Network is unreachable>",
+  "marks": [],
+  "ctype": "",
+  "bytes": 0,
+  "origin": "lubin776"
+ },
+ {
+  "name": "线路3",
+  "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
+  "kind": "TXT",
   "reason": "",
   "marks": [],
   "ctype": "text/plain",
-  "bytes": 105522,
+  "bytes": 3916,
   "origin": "lubin776"
  },
  {
@@ -602,7 +612,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 200000,
+  "bytes": 158715,
   "origin": "lubin776"
  },
  {
@@ -712,7 +722,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 136212,
+  "bytes": 140136,
   "origin": "lubin776"
  },
  {
@@ -742,7 +752,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 54280,
+  "bytes": 47779,
   "origin": "lubin776"
  },
  {
@@ -752,7 +762,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/x-mpegurl; charset=utf-8",
-  "bytes": 34317,
+  "bytes": 41736,
   "origin": "lubin776"
  },
  {
@@ -772,7 +782,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 101226,
+  "bytes": 98560,
   "origin": "lubin776"
  },
  {
@@ -792,7 +802,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 13823,
+  "bytes": 15993,
   "origin": "lubin776"
  },
  {
@@ -802,7 +812,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/vnd.apple.mpegurl; charset=utf-8",
-  "bytes": 11255,
+  "bytes": 10941,
   "origin": "lubin776"
  },
  {
@@ -832,17 +842,17 @@
   "reason": "",
   "marks": [],
   "ctype": "application/x-mpegurl; charset=utf-8",
-  "bytes": 68784,
+  "bytes": 68872,
   "origin": "lubin776"
  },
  {
   "name": "韩国Panda直播",
   "url": "https://jsnzkpg4.pages.dev/https://xiongmao.caonizuzong.indevs.in/all.m3u",
-  "kind": "M3U",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "HTTP Error 500: Internal Server Error",
   "marks": [],
-  "ctype": "audio/x-mpegurl",
-  "bytes": 18970,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
