@@ -5,16 +5,12 @@
       "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/zueston/tvbox-api-backup/main/output/android5/singlead.json"
     },
     {
-      "sourceName": "my interface",
-      "sourceUrl": "http://124.223.214.31:8/api.json"
-    },
-    {
       "sourceName": "【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】",
       "sourceUrl": "http://124.223.214.31:16/8888"
     },
     {
-      "sourceName": "新接口",
-      "sourceUrl": "https://www.iyouhun.com/tv/wex"
+      "sourceName": "my interface",
+      "sourceUrl": "http://124.223.214.31:8/api.json"
     },
     {
       "sourceName": "游魂多仓",
@@ -29,6 +25,10 @@
       "sourceUrl": "https://clun.top/fun.json"
     },
     {
+      "sourceName": "新接口",
+      "sourceUrl": "https://www.iyouhun.com/tv/wex"
+    },
+    {
       "sourceName": "宝盒",
       "sourceUrl": "https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
     }
@@ -39,16 +39,12 @@
       "name": "四源聚合·主仓库(需验证)"
     },
     {
-      "url": "http://124.223.214.31:8/api.json",
-      "name": "my interface"
-    },
-    {
       "url": "http://124.223.214.31:16/8888",
       "name": "【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】"
     },
     {
-      "url": "https://www.iyouhun.com/tv/wex",
-      "name": "新接口"
+      "url": "http://124.223.214.31:8/api.json",
+      "name": "my interface"
     },
     {
       "url": "https://www.iyouhun.com/tv/dc",
@@ -61,6 +57,10 @@
     {
       "url": "https://clun.top/fun.json",
       "name": "https://clun.top/fun.json"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/wex",
+      "name": "新接口"
     },
     {
       "url": "https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
@@ -73,16 +73,12 @@
       "name": "四源聚合·主仓库(需验证)"
     },
     {
-      "url": "http://124.223.214.31:8/api.json",
-      "name": "my interface"
-    },
-    {
       "url": "http://124.223.214.31:16/8888",
       "name": "【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】"
     },
     {
-      "url": "https://www.iyouhun.com/tv/wex",
-      "name": "新接口"
+      "url": "http://124.223.214.31:8/api.json",
+      "name": "my interface"
     },
     {
       "url": "https://www.iyouhun.com/tv/dc",
@@ -95,6 +91,10 @@
     {
       "url": "https://clun.top/fun.json",
       "name": "https://clun.top/fun.json"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/wex",
+      "name": "新接口"
     },
     {
       "url": "https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",

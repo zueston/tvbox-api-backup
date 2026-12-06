@@ -1,4 +1,4 @@
-以下 15 条**不能直接当订阅地址填**（或浏览器打开需先过中间页），其余 70 条可直连。
+以下 15 条**不能直接当订阅地址填**（或浏览器打开需先过中间页），其余 73 条可直连。
 
 | 名称 | 类型 | 判定 | 完整地址 |
 |---|---|---|---|
@@ -8,10 +8,10 @@
 | 尘墨 | HTML | 网页/验证页（授权/注册公告/JS跳转/倒计时） | `https://52xiaobai.cn/ceshi/zb.php` |
 | 划了 | FAIL | 拉取失败 | `https://pan.szfx.top/down.php/dcb0cc6a6935b5e62b2659eba6718471.txt` |
 | 夜空 | FAIL | 拉取失败 | `https://pan.szfx.top/down.php/4f5dad27633e1293d7ef2317ee9c801e.txt` |
-| 线路1 | FAIL | 拉取失败 | `http://www.52top.com.cn:678/downloads/migu.txt` |
+| 线路 | FAIL | 拉取失败 | `http://www.52top.com.cn:678/downloads/migu.txt` |
 | 裤佬YY直播 | FAIL | 拉取失败 | `https://yy.445569.xyz/live.m3u` |
+| 裤佬百战直播 | FAIL | 拉取失败 | `https://baizhan.445569.xyz/live.m3u` |
 | 裤佬虎牙直播 | FAIL | 拉取失败 | `https://huya.445569.xyz/live.m3u` |
-| 韩国Panda直播 | FAIL | 拉取失败 | `https://jsnzkpg4.pages.dev/https://xiongmao.caonizuzong.indevs.in/all.m3u` |
 | 夜空1 | TXT | 源可直连，网页打开是网盘下载页/网盘域 | `https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt` |
 | 央视频 | M3U | 源可直连，网页打开是网盘下载页 | `https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt` |
 | 很少 | TXT | 源可直连，网页打开是网盘下载页 | `https://mpimg.cn/down.php/fa04b02ffac54ac877f5250d3d70e494.txt` |

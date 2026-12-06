@@ -26,7 +26,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 89695,
+  "bytes": 155758,
   "origin": "lubin776"
  },
  {
@@ -56,7 +56,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 67979,
+  "bytes": 67753,
   "origin": "lubin776"
  },
  {
@@ -116,7 +116,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 19061,
+  "bytes": 18487,
   "origin": "lubin776"
  },
  {
@@ -136,7 +136,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 112775,
+  "bytes": 114160,
   "origin": "lubin776"
  },
  {
@@ -286,7 +286,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 23321,
+  "bytes": 23998,
   "origin": "lubin776"
  },
  {
@@ -298,7 +298,7 @@
    "SPA空壳"
   ],
   "ctype": "text/html",
-  "bytes": 1537,
+  "bytes": 2007,
   "origin": "lubin776"
  },
  {
@@ -348,7 +348,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 115633,
+  "bytes": 114941,
   "origin": "lubin776"
  },
  {
@@ -363,12 +363,22 @@
  },
  {
   "name": "咪咕TV直播",
+  "url": "http://8.137.121.66:20241",
+  "kind": "M3U",
+  "reason": "",
+  "marks": [],
+  "ctype": "text/plain;charset=utf-8",
+  "bytes": 170226,
+  "origin": "lubin776"
+ },
+ {
+  "name": "咪咕TV直播",
   "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA",
   "kind": "HTML",
   "reason": "返回网页而非源数据",
   "marks": [],
   "ctype": "text/html; charset=utf-8",
-  "bytes": 20133,
+  "bytes": 5653,
   "origin": "lubin776"
  },
  {
@@ -468,7 +478,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain",
-  "bytes": 6379,
+  "bytes": 7219,
   "origin": "lubin776"
  },
  {
@@ -478,7 +488,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 172423,
+  "bytes": 174462,
   "origin": "lubin776"
  },
  {
@@ -562,7 +572,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 136872,
+  "bytes": 135942,
   "origin": "lubin776"
  },
  {
@@ -576,7 +586,7 @@
   "origin": "lubin776"
  },
  {
-  "name": "线路1",
+  "name": "线路",
   "url": "http://www.52top.com.cn:678/downloads/migu.txt",
   "kind": "FAIL",
   "reason": "<urlopen error [Errno 101] Network is unreachable>",
@@ -586,13 +596,33 @@
   "origin": "lubin776"
  },
  {
-  "name": "线路3",
+  "name": "线路1",
   "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
   "kind": "TXT",
   "reason": "",
   "marks": [],
   "ctype": "text/plain",
   "bytes": 3916,
+  "origin": "lubin776"
+ },
+ {
+  "name": "线路5",
+  "url": "https://7337.kstore.vip/xw/lib/Yoursmile.txt",
+  "kind": "TXT",
+  "reason": "",
+  "marks": [],
+  "ctype": "text/plain",
+  "bytes": 115633,
+  "origin": "lubin776"
+ },
+ {
+  "name": "线路6",
+  "url": "https://7337.kstore.vip/xw/lib/平台直播.txt",
+  "kind": "TXT",
+  "reason": "",
+  "marks": [],
+  "ctype": "text/plain",
+  "bytes": 98707,
   "origin": "lubin776"
  },
  {
@@ -612,7 +642,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 158715,
+  "bytes": 182992,
   "origin": "lubin776"
  },
  {
@@ -722,7 +752,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 140136,
+  "bytes": 145808,
   "origin": "lubin776"
  },
  {
@@ -752,7 +782,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 47779,
+  "bytes": 60975,
   "origin": "lubin776"
  },
  {
@@ -762,7 +792,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/x-mpegurl; charset=utf-8",
-  "bytes": 41736,
+  "bytes": 41095,
   "origin": "lubin776"
  },
  {
@@ -782,7 +812,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 98560,
+  "bytes": 105072,
   "origin": "lubin776"
  },
  {
@@ -802,17 +832,17 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 15993,
+  "bytes": 22659,
   "origin": "lubin776"
  },
  {
   "name": "裤佬百战直播",
   "url": "https://baizhan.445569.xyz/live.m3u",
-  "kind": "M3U",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "HTTP Error 500: Internal Server Error",
   "marks": [],
-  "ctype": "application/vnd.apple.mpegurl; charset=utf-8",
-  "bytes": 10941,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
@@ -842,17 +872,17 @@
   "reason": "",
   "marks": [],
   "ctype": "application/x-mpegurl; charset=utf-8",
-  "bytes": 68872,
+  "bytes": 69098,
   "origin": "lubin776"
  },
  {
   "name": "韩国Panda直播",
   "url": "https://jsnzkpg4.pages.dev/https://xiongmao.caonizuzong.indevs.in/all.m3u",
-  "kind": "FAIL",
-  "reason": "HTTP Error 500: Internal Server Error",
+  "kind": "M3U",
+  "reason": "",
   "marks": [],
-  "ctype": "",
-  "bytes": 0,
+  "ctype": "audio/x-mpegurl",
+  "bytes": 14951,
   "origin": "lubin776"
  },
  {

@@ -1,4 +1,4 @@
-# 直播源清单 2026-11-29 13:42:15  共85
+# 直播源清单 2026-12-06 13:51:03  共88
 APTV	https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u	lubin776
 BMCH	https://play.iptv365.org/香雅情/lives/BMCH.txt	lubin776
 B站直播	https://sub.ottiptv.cc/bililive.m3u	lubin776
@@ -35,6 +35,7 @@ yuan	http://wangziduoqing.com/yuan/zb.txt	lubin776
 华视TV直播	https://445569.pages.dev/https://raw.githubusercontent.com/swhtv/111/refs/heads/main/华视box华视大全swtv	lubin776
 南风直播源	https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt	lubin776
 咪咕	https://develop202.github.io/migu_video/interface.txt	lubin776
+咪咕TV直播	http://8.137.121.66:20241	lubin776
 咪咕TV直播	https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA	lubin776
 地方台直播	https://sd.shandong.bbroot.com/xk/zb.txt	lubin776
 夜空	https://pan.szfx.top/down.php/4f5dad27633e1293d7ef2317ee9c801e.txt	lubin776
@@ -55,8 +56,10 @@ yuan	http://wangziduoqing.com/yuan/zb.txt	lubin776
 游魂	https://www.iyouhun.com/tv/zb	lubin776
 电视直播	http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt	lubin776
 移动	https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/ext/移动	lubin776
-线路1	http://www.52top.com.cn:678/downloads/migu.txt	lubin776
-线路3	http://iptv.ruyitv.cc/m3u/tv.txt	lubin776
+线路	http://www.52top.com.cn:678/downloads/migu.txt	lubin776
+线路1	http://iptv.ruyitv.cc/m3u/tv.txt	lubin776
+线路5	https://7337.kstore.vip/xw/lib/Yoursmile.txt	lubin776
+线路6	https://7337.kstore.vip/xw/lib/平台直播.txt	lubin776
 经典电视剧	https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt	lubin776
 综合直播	https://ds65.tv1288.xyz	lubin776
 综合直播1线	http://193.123.86.190:14888/TV/iptv.php	lubin776
