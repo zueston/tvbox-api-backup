@@ -26,7 +26,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 155758,
+  "bytes": 181563,
   "origin": "lubin776"
  },
  {
@@ -56,7 +56,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 67753,
+  "bytes": 68388,
   "origin": "lubin776"
  },
  {
@@ -116,7 +116,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 18487,
+  "bytes": 16815,
   "origin": "lubin776"
  },
  {
@@ -136,7 +136,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 114160,
+  "bytes": 113521,
   "origin": "lubin776"
  },
  {
@@ -286,7 +286,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 23998,
+  "bytes": 24884,
   "origin": "lubin776"
  },
  {
@@ -368,7 +368,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain;charset=utf-8",
-  "bytes": 170226,
+  "bytes": 150211,
   "origin": "lubin776"
  },
  {
@@ -378,17 +378,17 @@
   "reason": "返回网页而非源数据",
   "marks": [],
   "ctype": "text/html; charset=utf-8",
-  "bytes": 5653,
+  "bytes": 150211,
   "origin": "lubin776"
  },
  {
   "name": "地方台直播",
   "url": "https://sd.shandong.bbroot.com/xk/zb.txt",
-  "kind": "TXT",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "HTTP Error 403: Forbidden",
   "marks": [],
-  "ctype": "text/plain",
-  "bytes": 200000,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
@@ -488,7 +488,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 174462,
+  "bytes": 172814,
   "origin": "lubin776"
  },
  {
@@ -572,7 +572,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 135942,
+  "bytes": 140099,
   "origin": "lubin776"
  },
  {
@@ -628,11 +628,11 @@
  {
   "name": "经典电视剧",
   "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt",
-  "kind": "TXT",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "HTTP Error 525: Origin SSL Handshake Error",
   "marks": [],
-  "ctype": "text/plain",
-  "bytes": 200000,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
@@ -642,7 +642,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 182992,
+  "bytes": 165790,
   "origin": "lubin776"
  },
  {
@@ -752,7 +752,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 145808,
+  "bytes": 122737,
   "origin": "lubin776"
  },
  {
@@ -782,7 +782,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 60975,
+  "bytes": 28368,
   "origin": "lubin776"
  },
  {
@@ -792,7 +792,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/x-mpegurl; charset=utf-8",
-  "bytes": 41095,
+  "bytes": 18460,
   "origin": "lubin776"
  },
  {
@@ -808,11 +808,11 @@
  {
   "name": "裤佬抖音直播",
   "url": "https://douyin.445569.xyz/live.m3u",
-  "kind": "M3U",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "The read operation timed out",
   "marks": [],
-  "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 105072,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
@@ -832,17 +832,17 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 22659,
+  "bytes": 2118,
   "origin": "lubin776"
  },
  {
   "name": "裤佬百战直播",
   "url": "https://baizhan.445569.xyz/live.m3u",
-  "kind": "FAIL",
-  "reason": "HTTP Error 500: Internal Server Error",
+  "kind": "M3U",
+  "reason": "",
   "marks": [],
-  "ctype": "",
-  "bytes": 0,
+  "ctype": "application/vnd.apple.mpegurl; charset=utf-8",
+  "bytes": 10191,
   "origin": "lubin776"
  },
  {
@@ -872,7 +872,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/x-mpegurl; charset=utf-8",
-  "bytes": 69098,
+  "bytes": 59024,
   "origin": "lubin776"
  },
  {
@@ -882,7 +882,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl",
-  "bytes": 14951,
+  "bytes": 10636,
   "origin": "lubin776"
  },
  {
@@ -893,6 +893,16 @@
   "marks": [],
   "ctype": "text/plain",
   "bytes": 200000,
+  "origin": "lubin776"
+ },
+ {
+  "name": "风云试看",
+  "url": "http://iptv.4666888.xyz/FYTV.txt",
+  "kind": "HTML",
+  "reason": "返回网页而非源数据",
+  "marks": [],
+  "ctype": "text/html",
+  "bytes": 138,
   "origin": "lubin776"
  }
 ]

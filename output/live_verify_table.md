@@ -1,4 +1,4 @@
-以下 15 条**不能直接当订阅地址填**（或浏览器打开需先过中间页），其余 73 条可直连。
+以下 18 条**不能直接当订阅地址填**（或浏览器打开需先过中间页），其余 71 条可直连。
 
 | 名称 | 类型 | 判定 | 完整地址 |
 |---|---|---|---|
@@ -6,11 +6,14 @@
 | 全球 | HTML | 网页/验证页（SPA空壳） | `http://xingioe.top/down.php/82d0754d79de3be03e9b63e4d2d96818.jpg` |
 | 咪咕TV直播 | HTML | 网页/验证页 | `https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA` |
 | 尘墨 | HTML | 网页/验证页（授权/注册公告/JS跳转/倒计时） | `https://52xiaobai.cn/ceshi/zb.php` |
+| 风云试看 | HTML | 网页/验证页 | `http://iptv.4666888.xyz/FYTV.txt` |
 | 划了 | FAIL | 拉取失败 | `https://pan.szfx.top/down.php/dcb0cc6a6935b5e62b2659eba6718471.txt` |
+| 地方台直播 | FAIL | 拉取失败 | `https://sd.shandong.bbroot.com/xk/zb.txt` |
 | 夜空 | FAIL | 拉取失败 | `https://pan.szfx.top/down.php/4f5dad27633e1293d7ef2317ee9c801e.txt` |
 | 线路 | FAIL | 拉取失败 | `http://www.52top.com.cn:678/downloads/migu.txt` |
+| 经典电视剧 | FAIL | 拉取失败 | `https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt` |
 | 裤佬YY直播 | FAIL | 拉取失败 | `https://yy.445569.xyz/live.m3u` |
-| 裤佬百战直播 | FAIL | 拉取失败 | `https://baizhan.445569.xyz/live.m3u` |
+| 裤佬抖音直播 | FAIL | 拉取失败 | `https://douyin.445569.xyz/live.m3u` |
 | 裤佬虎牙直播 | FAIL | 拉取失败 | `https://huya.445569.xyz/live.m3u` |
 | 夜空1 | TXT | 源可直连，网页打开是网盘下载页/网盘域 | `https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt` |
 | 央视频 | M3U | 源可直连，网页打开是网盘下载页 | `https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt` |
