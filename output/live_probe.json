@@ -6,7 +6,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 21971,
+  "bytes": 22334,
   "origin": "lubin776"
  },
  {
@@ -26,7 +26,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 181563,
+  "bytes": 154326,
   "origin": "lubin776"
  },
  {
@@ -56,7 +56,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 68388,
+  "bytes": 67900,
   "origin": "lubin776"
  },
  {
@@ -86,7 +86,19 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 21971,
+  "bytes": 22334,
+  "origin": "lubin776"
+ },
+ {
+  "name": "Kimentanm1线",
+  "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+  "kind": "HTML",
+  "reason": "返回网页而非源数据（SPA空壳）",
+  "marks": [
+   "SPA空壳"
+  ],
+  "ctype": "text/html",
+  "bytes": 2056,
   "origin": "lubin776"
  },
  {
@@ -116,7 +128,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 16815,
+  "bytes": 25558,
   "origin": "lubin776"
  },
  {
@@ -136,21 +148,11 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 113521,
+  "bytes": 109865,
   "origin": "lubin776"
  },
  {
   "name": "YY轮播1线",
-  "url": "https://file.icve.com.cn/file_doc/178/700/2C9AF1F98DBC1523826C0CD4DA8D8947.m3u",
-  "kind": "M3U",
-  "reason": "",
-  "marks": [],
-  "ctype": "audio/x-mpegurl",
-  "bytes": 124359,
-  "origin": "lubin776"
- },
- {
-  "name": "YY轮播2线",
   "url": "https://ztha.top/TVBox/lib/yylunbo.m3u",
   "kind": "M3U",
   "reason": "",
@@ -216,7 +218,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 79406,
+  "bytes": 75405,
   "origin": "lubin776"
  },
  {
@@ -286,7 +288,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 24884,
+  "bytes": 23754,
   "origin": "lubin776"
  },
  {
@@ -298,7 +300,7 @@
    "SPA空壳"
   ],
   "ctype": "text/html",
-  "bytes": 2007,
+  "bytes": 2374,
   "origin": "lubin776"
  },
  {
@@ -342,6 +344,18 @@
   "origin": "lubin776"
  },
  {
+  "name": "华视界APP抓包",
+  "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
+  "kind": "TXT",
+  "reason": "",
+  "marks": [
+   "带token参数"
+  ],
+  "ctype": "text/plain; charset=utf-8",
+  "bytes": 140877,
+  "origin": "lubin776"
+ },
+ {
   "name": "南风直播源",
   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt",
   "kind": "TXT",
@@ -363,32 +377,22 @@
  },
  {
   "name": "咪咕TV直播",
-  "url": "http://8.137.121.66:20241",
-  "kind": "M3U",
-  "reason": "",
-  "marks": [],
-  "ctype": "text/plain;charset=utf-8",
-  "bytes": 150211,
-  "origin": "lubin776"
- },
- {
-  "name": "咪咕TV直播",
   "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA",
   "kind": "HTML",
   "reason": "返回网页而非源数据",
   "marks": [],
   "ctype": "text/html; charset=utf-8",
-  "bytes": 150211,
+  "bytes": 336,
   "origin": "lubin776"
  },
  {
   "name": "地方台直播",
   "url": "https://sd.shandong.bbroot.com/xk/zb.txt",
-  "kind": "FAIL",
-  "reason": "HTTP Error 403: Forbidden",
+  "kind": "TXT",
+  "reason": "",
   "marks": [],
-  "ctype": "",
-  "bytes": 0,
+  "ctype": "text/plain",
+  "bytes": 200000,
   "origin": "lubin776"
  },
  {
@@ -446,7 +450,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 165912,
+  "bytes": 200000,
   "origin": "lubin776"
  },
  {
@@ -488,21 +492,11 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 172814,
+  "bytes": 173580,
   "origin": "lubin776"
  },
  {
   "name": "斗鱼一起看1线",
-  "url": "https://file.icve.com.cn/file_doc/254/346/3FB56B2C49DF92B3252352FBE5CD00F1.m3u",
-  "kind": "M3U",
-  "reason": "",
-  "marks": [],
-  "ctype": "audio/x-mpegurl",
-  "bytes": 176479,
-  "origin": "lubin776"
- },
- {
-  "name": "斗鱼一起看2线",
   "url": "https://ztha.top/TVBox/lib/douyuyqk.m3u",
   "kind": "M3U",
   "reason": "",
@@ -572,7 +566,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 140099,
+  "bytes": 124950,
   "origin": "lubin776"
  },
  {
@@ -628,11 +622,11 @@
  {
   "name": "经典电视剧",
   "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt",
-  "kind": "FAIL",
-  "reason": "HTTP Error 525: Origin SSL Handshake Error",
+  "kind": "TXT",
+  "reason": "",
   "marks": [],
-  "ctype": "",
-  "bytes": 0,
+  "ctype": "text/plain",
+  "bytes": 200000,
   "origin": "lubin776"
  },
  {
@@ -642,7 +636,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 165790,
+  "bytes": 200000,
   "origin": "lubin776"
  },
  {
@@ -658,11 +652,11 @@
  {
   "name": "综合直播2线",
   "url": "https://ghfast.top/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
-  "kind": "M3U",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "<urlopen error [Errno -2] Name or service not known>",
   "marks": [],
-  "ctype": "text/plain; charset=utf-8",
-  "bytes": 469,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
@@ -712,21 +706,11 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 200000,
+  "bytes": 196942,
   "origin": "lubin776"
  },
  {
   "name": "虎牙一起看1线",
-  "url": "https://file.icve.com.cn/file_doc/946/41/ECB0A5FBED1D8C4D4E049E95DB9F756F.m3u",
-  "kind": "M3U",
-  "reason": "",
-  "marks": [],
-  "ctype": "audio/x-mpegurl",
-  "bytes": 200000,
-  "origin": "lubin776"
- },
- {
-  "name": "虎牙一起看2线",
   "url": "https://ztha.top/TVBox/lib/huyayqk.m3u",
   "kind": "M3U",
   "reason": "",
@@ -752,7 +736,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 122737,
+  "bytes": 120800,
   "origin": "lubin776"
  },
  {
@@ -782,7 +766,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 28368,
+  "bytes": 33260,
   "origin": "lubin776"
  },
  {
@@ -792,7 +776,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/x-mpegurl; charset=utf-8",
-  "bytes": 18460,
+  "bytes": 8313,
   "origin": "lubin776"
  },
  {
@@ -808,11 +792,11 @@
  {
   "name": "裤佬抖音直播",
   "url": "https://douyin.445569.xyz/live.m3u",
-  "kind": "FAIL",
-  "reason": "The read operation timed out",
+  "kind": "M3U",
+  "reason": "",
   "marks": [],
-  "ctype": "",
-  "bytes": 0,
+  "ctype": "audio/x-mpegurl; charset=utf-8",
+  "bytes": 110272,
   "origin": "lubin776"
  },
  {
@@ -832,22 +816,22 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 2118,
+  "bytes": 8,
   "origin": "lubin776"
  },
  {
   "name": "裤佬百战直播",
   "url": "https://baizhan.445569.xyz/live.m3u",
-  "kind": "M3U",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "HTTP Error 500: Internal Server Error",
   "marks": [],
-  "ctype": "application/vnd.apple.mpegurl; charset=utf-8",
-  "bytes": 10191,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
   "name": "裤佬虎牙直播",
-  "url": "https://yahu.445569.xyz/live.m3u",
+  "url": "https://hhhy.445569.xyz/live.m3u",
   "kind": "M3U",
   "reason": "",
   "marks": [],
@@ -872,7 +856,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/x-mpegurl; charset=utf-8",
-  "bytes": 59024,
+  "bytes": 64380,
   "origin": "lubin776"
  },
  {
@@ -882,7 +866,7 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl",
-  "bytes": 10636,
+  "bytes": 10629,
   "origin": "lubin776"
  },
  {
