@@ -13,8 +13,12 @@
       "sourceUrl": "http://124.223.214.31:16/8888"
     },
     {
-      "sourceName": "https://clun.top/fun.json",
-      "sourceUrl": "https://clun.top/fun.json"
+      "sourceName": "新接口",
+      "sourceUrl": "https://www.iyouhun.com/tv/wex"
+    },
+    {
+      "sourceName": "hhh",
+      "sourceUrl": "https://www.iyouhun.com/tv/fty"
     },
     {
       "sourceName": "游魂多仓",
@@ -25,12 +29,8 @@
       "sourceUrl": "https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
     },
     {
-      "sourceName": "新接口",
-      "sourceUrl": "https://www.iyouhun.com/tv/wex"
-    },
-    {
-      "sourceName": "hhh",
-      "sourceUrl": "https://www.iyouhun.com/tv/fty"
+      "sourceName": "https://clun.top/fun.json",
+      "sourceUrl": "https://clun.top/fun.json"
     }
   ],
   "profiles": [
@@ -47,8 +47,12 @@
       "name": "【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】"
     },
     {
-      "url": "https://clun.top/fun.json",
-      "name": "https://clun.top/fun.json"
+      "url": "https://www.iyouhun.com/tv/wex",
+      "name": "新接口"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/fty",
+      "name": "hhh"
     },
     {
       "url": "https://www.iyouhun.com/tv/dc",
@@ -59,12 +63,8 @@
       "name": "宝盒"
     },
     {
-      "url": "https://www.iyouhun.com/tv/wex",
-      "name": "新接口"
-    },
-    {
-      "url": "https://www.iyouhun.com/tv/fty",
-      "name": "hhh"
+      "url": "https://clun.top/fun.json",
+      "name": "https://clun.top/fun.json"
     }
   ],
   "urls": [
@@ -81,8 +81,12 @@
       "name": "【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】"
     },
     {
-      "url": "https://clun.top/fun.json",
-      "name": "https://clun.top/fun.json"
+      "url": "https://www.iyouhun.com/tv/wex",
+      "name": "新接口"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/fty",
+      "name": "hhh"
     },
     {
       "url": "https://www.iyouhun.com/tv/dc",
@@ -93,12 +97,8 @@
       "name": "宝盒"
     },
     {
-      "url": "https://www.iyouhun.com/tv/wex",
-      "name": "新接口"
-    },
-    {
-      "url": "https://www.iyouhun.com/tv/fty",
-      "name": "hhh"
+      "url": "https://clun.top/fun.json",
+      "name": "https://clun.top/fun.json"
     }
   ],
   "sp": "",

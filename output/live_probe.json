@@ -26,7 +26,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 154326,
+  "bytes": 176345,
   "origin": "lubin776"
  },
  {
@@ -56,7 +56,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 67900,
+  "bytes": 68472,
   "origin": "lubin776"
  },
  {
@@ -128,7 +128,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 25558,
+  "bytes": 16809,
   "origin": "lubin776"
  },
  {
@@ -148,7 +148,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 109865,
+  "bytes": 114259,
   "origin": "lubin776"
  },
  {
@@ -218,7 +218,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 75405,
+  "bytes": 76158,
   "origin": "lubin776"
  },
  {
@@ -288,7 +288,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 23754,
+  "bytes": 23749,
   "origin": "lubin776"
  },
  {
@@ -316,11 +316,14 @@
  {
   "name": "划了",
   "url": "https://pan.szfx.top/down.php/dcb0cc6a6935b5e62b2659eba6718471.txt",
-  "kind": "FAIL",
-  "reason": "<urlopen error [Errno 111] Connection refused>",
-  "marks": [],
-  "ctype": "",
-  "bytes": 0,
+  "kind": "TXT",
+  "reason": "",
+  "marks": [
+   "网盘下载页",
+   "网盘域"
+  ],
+  "ctype": "application/force-download",
+  "bytes": 115641,
   "origin": "lubin776"
  },
  {
@@ -346,13 +349,11 @@
  {
   "name": "华视界APP抓包",
   "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
-  "kind": "TXT",
-  "reason": "",
-  "marks": [
-   "带token参数"
-  ],
-  "ctype": "text/plain; charset=utf-8",
-  "bytes": 140877,
+  "kind": "FAIL",
+  "reason": "HTTP Error 401: Unauthorized",
+  "marks": [],
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
@@ -378,11 +379,11 @@
  {
   "name": "咪咕TV直播",
   "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA",
-  "kind": "HTML",
-  "reason": "返回网页而非源数据",
+  "kind": "FAIL",
+  "reason": "HTTP Error 500: Internal Server Error",
   "marks": [],
-  "ctype": "text/html; charset=utf-8",
-  "bytes": 336,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
@@ -398,11 +399,14 @@
  {
   "name": "夜空",
   "url": "https://pan.szfx.top/down.php/4f5dad27633e1293d7ef2317ee9c801e.txt",
-  "kind": "FAIL",
-  "reason": "<urlopen error [Errno 111] Connection refused>",
-  "marks": [],
-  "ctype": "",
-  "bytes": 0,
+  "kind": "TXT",
+  "reason": "",
+  "marks": [
+   "网盘下载页",
+   "网盘域"
+  ],
+  "ctype": "application/force-download",
+  "bytes": 200000,
   "origin": "lubin776"
  },
  {
@@ -492,7 +496,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 173580,
+  "bytes": 171883,
   "origin": "lubin776"
  },
  {
@@ -566,7 +570,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 124950,
+  "bytes": 126311,
   "origin": "lubin776"
  },
  {
@@ -706,7 +710,7 @@
   "reason": "",
   "marks": [],
   "ctype": "text/plain; charset=utf-8",
-  "bytes": 196942,
+  "bytes": 193880,
   "origin": "lubin776"
  },
  {
@@ -736,17 +740,17 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 120800,
+  "bytes": 140559,
   "origin": "lubin776"
  },
  {
   "name": "裤佬Twitch直播",
   "url": "https://twitch.445569.xyz/live.m3u",
-  "kind": "M3U",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "<urlopen error [Errno -2] Name or service not known>",
   "marks": [],
-  "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 200000,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
@@ -762,11 +766,11 @@
  {
   "name": "裤佬体育直播",
   "url": "https://jsnzkpg.de5.net/all.m3u",
-  "kind": "M3U",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "<urlopen error [Errno -3] Temporary failure in name resolution>",
   "marks": [],
-  "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 33260,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
@@ -776,7 +780,7 @@
   "reason": "",
   "marks": [],
   "ctype": "application/x-mpegurl; charset=utf-8",
-  "bytes": 8313,
+  "bytes": 18846,
   "origin": "lubin776"
  },
  {
@@ -796,47 +800,37 @@
   "reason": "",
   "marks": [],
   "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 110272,
+  "bytes": 106760,
   "origin": "lubin776"
  },
  {
   "name": "裤佬斗鱼直播",
   "url": "https://douyu.445569.xyz/live.m3u",
-  "kind": "M3U",
-  "reason": "",
-  "marks": [],
-  "ctype": "text/plain; charset=utf-8",
-  "bytes": 200000,
-  "origin": "lubin776"
- },
- {
-  "name": "裤佬来疯直播",
-  "url": "https://laifeng.445569.xyz/live.m3u",
-  "kind": "M3U",
-  "reason": "",
-  "marks": [],
-  "ctype": "audio/x-mpegurl; charset=utf-8",
-  "bytes": 8,
-  "origin": "lubin776"
- },
- {
-  "name": "裤佬百战直播",
-  "url": "https://baizhan.445569.xyz/live.m3u",
   "kind": "FAIL",
-  "reason": "HTTP Error 500: Internal Server Error",
+  "reason": "<urlopen error [Errno -2] Name or service not known>",
   "marks": [],
   "ctype": "",
   "bytes": 0,
   "origin": "lubin776"
  },
  {
-  "name": "裤佬虎牙直播",
-  "url": "https://hhhy.445569.xyz/live.m3u",
-  "kind": "M3U",
-  "reason": "",
+  "name": "裤佬来疯直播",
+  "url": "https://laifeng.445569.xyz/live.m3u",
+  "kind": "FAIL",
+  "reason": "<urlopen error [Errno -2] Name or service not known>",
   "marks": [],
-  "ctype": "text/plain; charset=utf-8",
-  "bytes": 200000,
+  "ctype": "",
+  "bytes": 0,
+  "origin": "lubin776"
+ },
+ {
+  "name": "裤佬百战直播",
+  "url": "https://baizhan.445569.xyz/live.m3u",
+  "kind": "FAIL",
+  "reason": "<urlopen error [Errno -2] Name or service not known>",
+  "marks": [],
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
@@ -852,21 +846,21 @@
  {
   "name": "裤佬酷狗直播",
   "url": "https://kugou.445569.xyz/live.m3u",
-  "kind": "M3U",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "<urlopen error [Errno -2] Name or service not known>",
   "marks": [],
-  "ctype": "application/x-mpegurl; charset=utf-8",
-  "bytes": 64380,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
   "name": "韩国Panda直播",
   "url": "https://jsnzkpg4.pages.dev/https://xiongmao.caonizuzong.indevs.in/all.m3u",
-  "kind": "M3U",
-  "reason": "",
+  "kind": "FAIL",
+  "reason": "HTTP Error 522: <none>",
   "marks": [],
-  "ctype": "audio/x-mpegurl",
-  "bytes": 10629,
+  "ctype": "",
+  "bytes": 0,
   "origin": "lubin776"
  },
  {
